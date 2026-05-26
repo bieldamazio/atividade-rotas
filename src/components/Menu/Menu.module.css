@@ -1,0 +1,48 @@
+.navegacao{
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    color: white;
+    background-color: var(--cor-1);
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    margin: 0 4% 0 10px;
+}
+
+.imglogo{
+    height: 100%;
+    width: auto;
+}
+
+.logotexto{
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-left: 10px;
+    cursor: default;
+}
+
+.links{
+    display: flex;
+    column-gap: 3rem;
+}
+
+.links a{
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.links a:focus, .links a:hover{
+    color: var(--cor-3);
+}
+
+@media (max-width: 774px){
+    .navegacao{
+        height: 72px;
+    }
+}

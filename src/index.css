@@ -1,0 +1,47 @@
+@font-face {
+  font-family: 'TaylorSwift';
+  src: local('TaylorSwift'), url('./fonts/TaylorSwift.ttf') format('true-type');
+}
+
+@font-face {
+  font-family: 'LanaDelRey';
+  src: local('LanaDelRey'), url('./fonts/LanaDelRey.ttf') format('true-type');
+}
+
+@font-face {
+  font-family: 'SabrinaCarpenter';
+  src: local('SabrinaCarpenter'), url('./fonts/SabrinaCarpenter.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'ChappelRoan';
+  src: local('ChappelRoan'), url('./assets/fontes/ChappelRoan.otf') format('opentype');
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root{
+  --cor-1: #232324;
+  --cor-2: #1d1d1d;
+  --cor-3: #230054;
+  --cor-4: #2e0064;
+  --cor-5: #390074;
+
+  --fonte-padrao: 'Poppins', sans-serif;
+  --fonte-taylor: 'TaylorSwift', sans-serif;
+  --fonte-lana: 'LanaDelRey', sans-serif;
+  --fonte-sabrina: 'SabrinaCarpenter', sans-serif;
+  --fonte-chappel: 'ChappelRoan', sans-serif;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--fonte-padrao);
+}
+
+body{
+  background-color: var(--cor-2);
+  color: white;
+}
