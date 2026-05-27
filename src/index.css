@@ -1,16 +1,16 @@
 @font-face {
   font-family: 'TaylorSwift';
-  src: local('TaylorSwift'), url('./fonts/TaylorSwift.ttf') format('true-type');
+  src: local('TaylorSwift'), url('./assets/fontes/TaylorSwift.ttf') format('truetype');
 }
 
 @font-face {
   font-family: 'LanaDelRey';
-  src: local('LanaDelRey'), url('./fonts/LanaDelRey.ttf') format('true-type');
+  src: local('LanaDelRey'), url('./assets/fontes/LanaDelRey.ttf') format('truetype');
 }
 
 @font-face {
   font-family: 'SabrinaCarpenter';
-  src: local('SabrinaCarpenter'), url('./fonts/SabrinaCarpenter.otf') format('opentype');
+  src: local('SabrinaCarpenter'), url('./assets/fontes/SabrinaCarpenter.otf') format('opentype');
 }
 
 @font-face {
@@ -18,14 +18,26 @@
   src: local('ChappelRoan'), url('./assets/fontes/ChappelRoan.otf') format('opentype');
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
-
 :root{
   --cor-1: #232324;
   --cor-2: #1d1d1d;
-  --cor-3: #230054;
-  --cor-4: #2e0064;
-  --cor-5: #390074;
+  --cor-3: #3d3d3d;
+  --cor-4: #fff236;
+  --cor-5: #323232;
+  --cor-6: #5d5d5d;
+  --cor-7: #c4c4c4;
+
+  --cor-sabrina: #4b5b6b;
+  --cor-taylor: #6995ba;
+  --cor-lana: #a7000b;
+  --cor-chappel: #36b187;
+
+  --cor-nfr: #8fa2ab;
+  --cor-nen: #dadcd1;
+  --cor-trafoamp: #091314;
+  --cor-sns: #204594;
+  --cor-lfl: #e8eadf;
+  --cor-uv: #2c2d2f;
 
   --fonte-padrao: 'Poppins', sans-serif;
   --fonte-taylor: 'TaylorSwift', sans-serif;

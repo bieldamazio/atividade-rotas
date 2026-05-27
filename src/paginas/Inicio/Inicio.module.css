@@ -1,0 +1,15 @@
+.titulo {
+    margin-left: 30px;
+    margin-top: 10px;
+}
+
+.carrossel{
+    width: 60%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tituloNoticias{
+    margin-left: 40px;
+    margin-top: 20px;
+}

@@ -15,7 +15,7 @@ const Menu = () =>{
                         <i class="fa-regular fa-house"></i> Início
                     </MenuLink>
                     <MenuLink to='/albuns'>
-                        Albuns
+                        Álbuns
                     </MenuLink>
                     <MenuLink to='/artistas'>
                         Artistas
@@ -24,6 +24,7 @@ const Menu = () =>{
                         Merch
                     </MenuLink>
                 </div>
+                <input type="text" name="pesquisa" id="pesquisa" placeholder="Pesquise aqui..." className={styles.pesquisa}/>
             </nav>
         </header>
     )

@@ -1,0 +1,55 @@
+.card{
+    width: 22.5%;
+    background-color: white;
+    border: 1px solid var(--cor-5);
+    border-radius: 15px;
+    color: black;
+    text-align: center;
+}
+
+.card:hover{
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+
+.imagemContainer{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid var(--cor-7);
+    border-radius: 15px 15px 0 0;
+}
+
+.nome{
+    margin-top: 10px;
+    font-size: 1.25rem;
+}
+
+.artista{
+    font-size: 0.8rem;
+    font-style: italic;
+}
+
+.preco{
+    margin: 10px 0;
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.botaoSacola{
+    margin-bottom: 10px;
+    padding: 10px 20px;
+    background-color: var(--cor-5);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.botaoSacola:hover{
+    background-color: var(--cor-6);
+    transition: background-color 0.3s ease;
+}

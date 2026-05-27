@@ -5,5 +5,5 @@
 }
 
 .linkDestacado{
-    text-decoration: underline;
+    border: 1px solid white;
 }

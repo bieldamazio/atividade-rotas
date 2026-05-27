@@ -1,0 +1,45 @@
+.merchContainer {
+    width: 95%;
+    background-color: var(--cor-5);
+    margin: 0 auto;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.merchHeader {
+    display: flex;
+    justify-content: space-between;
+}
+
+.merchHeader button {
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: 2rem;
+    margin-top: 15px;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+.merchContainer h1 {
+    font-size: 2rem;
+    padding: 10px 0 0 30px;
+}
+
+.merchContainer h2 {
+    font-size: 1rem;
+    font-weight: 400;
+    padding: 0 0 10px 30px;
+}
+
+.merchVitrine{
+    width: 98%;
+    justify-content: center;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding-bottom: 30px;
+    margin-bottom: 60px;
+    margin-top: 20px;
+}

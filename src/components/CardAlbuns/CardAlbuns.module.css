@@ -1,0 +1,87 @@
+.card{
+    width: 40%;
+    height: auto;
+    display: flex;
+}
+
+.informacoes{
+    padding: 20px 25px 20px 50px;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+}
+
+.descricao{   
+    font-size: 0.9rem;
+}
+
+.ano{
+    font-size: 1.5rem;
+}
+
+.imagemContainer{
+    width: 250px;
+    height: 100%;
+}
+
+.imagem{
+    width: 280px;
+    height: 100%;
+} 
+
+.artista{
+    font-style: italic;
+    font-size: 1.2rem;
+    margin-top: -5px;
+}
+
+.nfr{
+    background-color: var(--cor-nfr);
+}
+
+.nfr .nome{
+    font-size: 2.5rem;
+    font-weight: normal;
+}
+
+.trafoamp{
+    background-color: var(--cor-trafoamp);
+    font-size: 1.2rem;
+}
+
+.nen{
+    background-color: var(--cor-nen);
+    color: #3c3d49;
+}
+
+.nen .nome{
+    font-size: 2.5rem;
+    font-weight: normal;
+}
+
+.sns{
+    background-color: var(--cor-sns);
+}
+
+.sns .nome{
+    font-size: 1.7rem;
+}
+
+.lfl{
+    background-color: var(--cor-lfl);
+    color: #3c646a;
+}
+
+.lfl .nome{
+    font-size: 2.5rem;
+    font-weight: normal;
+}
+
+.uv{
+    background-color: var(--cor-uv);
+}
+
+.uv .nome{
+    font-size: 2.5rem;
+    font-weight: normal;
+}

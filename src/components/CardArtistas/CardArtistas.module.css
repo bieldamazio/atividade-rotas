@@ -1,0 +1,114 @@
+.cardContainer {
+    width: 65vw;
+    background-color: var(--cor-1);
+    padding: 50px;
+    border-radius: 50px;
+    border: 1px solid var(--cor-3);
+}
+
+.cardContainer .cardTitulo {
+    font-size: 5rem;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* CARD TAYLOR SWIFT */
+.cardTs{
+    margin-top: 130px;
+    height: 250px;
+    background-color: var(--cor-taylor);
+}
+
+.cardTs .cardTitulo{
+    color: white;
+    opacity: 0.7;
+}
+
+.cardTs .cardImg{
+    margin: 0 auto;
+    position: relative;
+    top: -200%;
+    left: -15%;
+    transform: scale(1.1);
+}
+
+/* CARD LANA DEL REY */
+.cardLdr{
+    background-color: var(--cor-lana);
+    height: 400px;
+}
+
+.cardLdr .cardTitulo{
+    color: white;
+    opacity: 0.85;
+    font-size: 6rem;
+}
+
+.cardLdr .cardDescricao{
+    width: 65%;
+    position: relative;
+    margin-top: 20px;
+    left: 35%;
+    text-align: left;
+    color: white;
+    font-family: 'Poppins';
+}
+
+.cardLdr .cardImg{
+    position: relative;
+    transform: scale(1.1);
+    top: -83.9%;
+}
+
+/* CARD SABRINA CARPENTER */
+.cardSc{
+    background-color: #ece8e5;
+    height: 500px;
+}
+
+.cardSc .cardTitulo{
+    color: var(--cor-sabrina);
+}
+
+.cardSc .cardDescricao{
+    width: 100%;
+    text-align: center;
+    color: var(--cor-sabrina);
+    font-family: 'Poppins';
+}
+
+.cardSc .cardImg{
+    width: 50%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    position: relative;
+    top: -28%;
+}
+
+/* CARD CHAPPEL ROAN */
+.cardCr{
+    background-color: var(--cor-chappel);
+    height: 300px;
+}
+
+.cardCr .cardTitulo{
+    color: white;
+    opacity: 0.85;
+    font-weight: 400;
+}
+
+.cardCr .cardDescricao{
+    width: 90%;
+    position: relative;
+    left: 10%;
+    text-align: center;
+    color: white;
+    font-family: 'Poppins';
+}
+
+.cardCr .cardImg{
+    position: relative;
+    top: -124.5%;
+    left: -20%;
+}
